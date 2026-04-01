@@ -1,0 +1,93 @@
+[
+  {
+    "id": "01",
+    "title": "Sintel trailer (1080p)",
+    "file": "01_sintel_1080p.mp4",
+    "duration_seconds": 52.0,
+    "url": "https://download.blender.org/durian/trailer/sintel_trailer-1080p.mp4"
+  },
+  {
+    "id": "02",
+    "title": "Sintel trailer (720p)",
+    "file": "02_sintel_720p.mp4",
+    "duration_seconds": 52.0,
+    "url": "https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4"
+  },
+  {
+    "id": "03",
+    "title": "Sintel trailer (480p)",
+    "file": "03_sintel_480p.mp4",
+    "duration_seconds": 52.0,
+    "url": "https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
+  },
+  {
+    "id": "04",
+    "title": "Sintel trailer (extra 480p copy)",
+    "file": "04_sintel_360p.mp4",
+    "duration_seconds": 52.0,
+    "url": "https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
+  },
+  {
+    "id": "05",
+    "title": "Big Buck Bunny (W3 sample)",
+    "file": "05_mov_bbb.mp4",
+    "duration_seconds": 10.0,
+    "url": "https://www.w3schools.com/html/mov_bbb.mp4"
+  },
+  {
+    "id": "06",
+    "title": "Sample clip (640×360)",
+    "file": "06_sample_640x360.mp4",
+    "duration_seconds": 13.6,
+    "url": "https://filesamples.com/samples/video/mp4/sample_640x360.mp4"
+  },
+  {
+    "id": "07",
+    "title": "Sample clip (5 seconds)",
+    "file": "07_sample_5s.mp4",
+    "duration_seconds": 5.0,
+    "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4"
+  },
+  {
+    "id": "08",
+    "title": "Sample clip (10 seconds)",
+    "file": "08_sample_10s.mp4",
+    "duration_seconds": 10.0,
+    "url": "https://samplelib.com/lib/preview/mp4/sample-10s.mp4"
+  },
+  {
+    "id": "09",
+    "title": "Sample clip (20 seconds)",
+    "file": "09_sample_20s.mp4",
+    "duration_seconds": 20.0,
+    "url": "https://samplelib.com/lib/preview/mp4/sample-20s.mp4"
+  },
+  {
+    "id": "10",
+    "title": "ExoPlayer test clip (10s)",
+    "file": "10_sample_1s.mp4",
+    "duration_seconds": 10.0,
+    "url": "https://storage.googleapis.com/exoplayer-test-media-1/mp4/android-screens-10s.mp4"
+  },
+  {
+    "id": "11",
+    "title": "Sample clip (1280×720)",
+    "file": "11_sample_1280x720.mp4",
+    "duration_seconds": 30.0,
+    "url": "https://filesamples.com/samples/video/mp4/sample_1280x720.mp4"
+  },
+  {
+    "id": "12",
+    "title": "Sample clip (960×540)",
+    "file": "12_sample_960x540.mp4",
+    "duration_seconds": 13.6,
+    "url": "https://filesamples.com/samples/video/mp4/sample_960x540.mp4"
+  },
+  {
+    "id": "13",
+    "title": "Sample clip (640×360) copy",
+    "file": "13_sample_320x240.mp4",
+    "duration_seconds": 13.6,
+    "url": "https://filesamples.com/samples/video/mp4/sample_640x360.mp4"
+  }
+]
